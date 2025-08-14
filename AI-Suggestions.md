@@ -6,6 +6,11 @@ requires the Moodle installation to be configured with an external AI/LLM, see
 
 https://docs.moodle.org/500/en/AI_tools
 
+It will also work with two other "back ends"
+
+* Local AI System from https://github.com/bycs-lp/moodle-local_ai_manager
+* Tool AI System is from https://github.com/marcusgreen/moodle-tool_aiconnect
+
 It adds the following settings visible at
 
 admin/settings.php?section=qbank_bulktags
